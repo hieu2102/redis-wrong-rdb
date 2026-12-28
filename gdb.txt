@@ -1,0 +1,3 @@
+p (char *)dictGetKey(kvstoreIteratorNext(kvstoreIteratorInit(server.db[0].keys)))
+
+p (char *)((robj *)dictGetVal(kvstoreIteratorNext(kvstoreIteratorInit(server.db[0].keys))))->ptr
